@@ -9,7 +9,7 @@ Client-side Fabric mod for **Minecraft 26.2** (Java 25) that adds strictly visua
   - **Phase 2:** Detects behavioral tells for **Explosive** (teleport), **Warrior** (sustained high speed), **Ranger** (jump away when approached), and **Howling** (nearby orange terracotta).
   - Suppresses glow on the 3 non-possessed chiefs so the target stands out immediately.
 - **HUD Warning & Editor:** Configurable top warning banner and compact badge with a drag-and-drop position editor.
-- **Hypixel Safe:** Strictly render-side and read-only. Never modifies hitboxes, reach, packets, or inputs, and never highlights occluded or invisible entities.
+- **Hypixel Safe:** Uses mob behaviour instead, making it less reliable but more "compliant", Strictly render-side and read-only. Never modifies hitboxes, reach, packets, or inputs, and never highlights occluded or invisible entities.
 
 ## Commands
 - `/yasm` — Open the configuration screen.
