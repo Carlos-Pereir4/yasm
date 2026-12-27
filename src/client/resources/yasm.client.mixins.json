@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "name.yasm.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MinecraftGlowMixin",
+		"EntityTeamColorMixin",
+		"EntityRendererOutlineMixin",
+		"WolfRenderStateMixin",
+		"WolfRendererMixin",
+		"LivingEntityRendererBeamMixin",
+		"ClientLevelBlockUpdateMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

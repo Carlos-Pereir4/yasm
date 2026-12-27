@@ -1,0 +1,45 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+*.launch
+
+# idea
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# os
+*.DS_Store
+Thumbs.db
+Desktop.ini
+
+# fabric / runtime
+run/
+logs/
+*.log
+
+# local AI / agent files
+AGENTS.md
+CLAUDE.md
+skills/
+.agents/
+.claude/
+.gemini/
+
+# java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr

@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "yasm",
+	"version": "${version}",
+	"name": "Yet Another SkyBlock Mod",
+	"description": "Client-side Hypixel SkyBlock visual highlights for the T5 Sven Packmaster boss fight.",
+	"authors": [
+		"Yet Another SkyBlock Mod"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"name.yasm.client.YasmClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "yasm.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
